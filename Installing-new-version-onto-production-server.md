@@ -11,7 +11,9 @@ Then, if the precompile mentioned creating a new .css file:
 
 And likewise if the precompile created a new .js file:
 
+
    cp public/assets/application-__LONG_FINGERPRINT__.js public/javascripts/application.js
+
 
 __Careful!__ Substitute the corresponding new fingerprint for the LONG_FINGERPRINT bits. 
 
