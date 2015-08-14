@@ -1,4 +1,4 @@
-ssh rails@contradb.com
+ssh rails 'at' contradb 'dot' com
 
     cd contra
     git pull
