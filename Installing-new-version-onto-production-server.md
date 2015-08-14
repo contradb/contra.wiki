@@ -15,7 +15,7 @@ And likewise if the precompile created a new .js file:
    cp public/assets/application-__LONG_FINGERPRINT__.js public/javascripts/application.js
 
 
-__Careful!__ Substitute the corresponding new fingerprint for the LONG_FINGERPRINT bits. 
+Be __careful!__ Substitute the corresponding new fingerprint for the LONG_FINGERPRINT bits. 
 
 Finally, smack around the webservers so that they'll load new versions:
 
