@@ -8,6 +8,14 @@ ssh rails@contradb.com
 Then, if the precompile mentioned creating a new .css file:
 
     cp public/assets/application-__LONG_FINGERPRINT__.css public/stylesheets/application.css
+
 And likewise if the precompile created a new .js file:
+
    cp public/assets/application-__LONG_FINGERPRINT__.js public/javascripts/application.js
-Obviously, substitute the corresponding new fingerprint for the __LONG_FINGERPRINT__ bits. 
+
+__Careful!__ Substitute the corresponding new fingerprint for the LONG_FINGERPRINT bits. 
+
+Finally, smack around the webservers so that they'll load new versions:
+
+    service nginx restart
+    sudo service unicorn restart
