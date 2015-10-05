@@ -19,7 +19,7 @@ __Be careful!__ Substitute the corresponding new fingerprint for the LONG_FINGER
 
 Finally, smack around the webservers so that they'll load new versions:
 
-    service nginx restart
+    sudo service nginx restart
     sudo service unicorn restart
 
 That's it! You've installed the latest version off of github. 
