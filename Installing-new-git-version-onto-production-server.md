@@ -5,6 +5,8 @@ ssh rails 'at' contradb 'dot' com
     . ../source-this
     rake assets:precompile
 
+(Dude, what about DB migrations or gem file updates?)
+
 Then, if the precompile mentioned creating a new .css file:
 
     cp public/assets/application-LONG_FINGERPRINT.css public/stylesheets/application.css
