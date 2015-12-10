@@ -2,10 +2,9 @@ ssh rails 'at' contradb 'dot' com
 
     cd contra
     git pull
+    bundle install --deployment
     . ../source-this
     rake assets:precompile
-
-(Dude, what about DB migrations or gem file updates?)
 
 Then, if the precompile mentioned creating a new .css file:
 
@@ -24,4 +23,4 @@ Finally, smack around the webservers so that they'll load new versions:
     sudo service nginx restart
     sudo service unicorn restart
 
-That's it! You've installed the latest version off of github. 
+That's it! You've installed the latest version off of github.
