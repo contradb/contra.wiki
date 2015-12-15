@@ -2,7 +2,7 @@ ssh rails 'at' contradb 'dot' com
 
     cd contra
     git pull
-    bundle install --deployment
+    bundle install --deployment --without development test
     rake assets:precompile
 
 Then, if the precompile mentioned creating a new .css file:
