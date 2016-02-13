@@ -1,4 +1,4 @@
-ssh rails 'at' contradb 'dot' com
+ssh into contradb.com as the non-root user
 
     cd contra
     git pull
