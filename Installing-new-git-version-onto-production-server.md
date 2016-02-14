@@ -5,7 +5,7 @@ ssh into contradb.com as the non-root user, and get ready for changes:
     sudo service unicorn stop
     git pull
     bundle install --deployment --without development test
-    rake assets:precompile
+    bundle exec rake assets:precompile
 
 Then, if the precompile mentioned creating a new .css file:
 
