@@ -1,6 +1,10 @@
 Welcome to the ContraDB wiki, the site for helping contributors to ContraDB. If you are coming at this as a member of the contra community, you might want to view [this dated video overview](https://www.youtube.com/watch?v=QN01mG9OMAE). If you are coming at this from the programming side, you might want to view [this other dated video overview](https://www.youtube.com/watch?v=krnlj2PyzyA).
 
-What's new?:
+## What can I do?
+* Enter [these dances](https://github.com/dcmorse/contra/wiki/Dances-in-need-of-Data-Entry-into-the-DB
+) into the DB 
+
+## What's new?:
 
 * Programs - it's an ordered list of dances, with optional text interspersed. Text can be things like "Break" or "Waltz". It auto-computes some things about the dance program, like which dance introduces which figures. I print out the whole thing prior to calling a night's dances. It's intended to compete with index cards. 
 
