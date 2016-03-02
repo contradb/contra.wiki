@@ -5,6 +5,7 @@ Welcome to the ContraDB wiki, the site for helping contributors to ContraDB. If 
 ## What can I do to help?
 * Enter [these dances](https://github.com/dcmorse/contra/wiki/Dances-in-need-of-Data-Entry-into-the-DB
 ) into the DB 
+* help with any of the [myriad programming tasks](https://github.com/dcmorse/contra/issues), especially with those tagged with ["Help Wanted"](https://github.com/dcmorse/contra/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)
 
 ## What's new?
 
