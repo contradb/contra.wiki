@@ -6,3 +6,8 @@ Authorization given [on Facebook](https://www.facebook.com/groups/377161165675/p
 Enter [these](http://www.childgrove.org/index.php/about-dances/dance-writers/jim-hemphill-dances) 
 except for [these] (http://contradb.com/choreographers/15). 
 Authorization given at Chance Dance, and by [email](https://mail.google.com/mail/u/0/#inbox/15328c9795508e1d) (link is into Dave's inbox)
+
+# Everything by Cary Ravitz
+Enter [these](http://www.dance.ravitz.us/) except for [these] (http://contradb.com/choreographers/2)
+Blessing via FBMessenger, 3-2-2016. 
+Note: semi-automatic translation of all 140 of these might be possible! If someone decides to go that way, there might be discussion on it [here](https://github.com/dcmorse/contra/issues/106). 
