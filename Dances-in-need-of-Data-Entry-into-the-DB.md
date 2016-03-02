@@ -4,5 +4,5 @@ Authorization given [on Facebook](https://www.facebook.com/groups/377161165675/p
 
 # Everything by Jim Hemphill
 Enter [these](http://www.childgrove.org/index.php/about-dances/dance-writers/jim-hemphill-dances) 
-except for [these] (http://contradb.com/choreographers/15), obviously. 
+except for [these] (http://contradb.com/choreographers/15). 
 Authorization given at Chance Dance, and by [email](https://mail.google.com/mail/u/0/#inbox/15328c9795508e1d) (link is into Dave's inbox)
