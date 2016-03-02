@@ -8,4 +8,5 @@ Welcome to the ContraDB wiki, the site for helping contributors to ContraDB. If 
 
 * Programs - it's an ordered list of dances, with optional text interspersed. Text can be things like "Break" or "Waltz". It auto-computes some things about the dance program, like which dance introduces which figures. I print out the whole thing prior to calling a night's dances. It's intended to compete with index cards. 
 
+## What's next?
 ContraDB is not feature-complete. Here's the list of [planned major enhancements](https://github.com/dcmorse/contra/issues?q=is%3Aissue+is%3Aopen+label%3Abig).
