@@ -4,4 +4,4 @@ Authorization given [on Facebook](https://www.facebook.com/groups/377161165675/p
 
 # Everything by Jim Hemphill
 Except for [these] (http://contradb.com/choreographers/15), obviously. 
-Authorization given at Chance Dance, and by [email](https://mail.google.com/mail/u/0/#inbox/15328c9795508e1d)(link is into Dave's inbox)
+Authorization given at Chance Dance, and by [email](https://mail.google.com/mail/u/0/#inbox/15328c9795508e1d) (link is into Dave's inbox)
