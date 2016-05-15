@@ -1,4 +1,5 @@
 # Ubuntu 14.04 LTS
+## Ubuntu 15.10 was similar
 ```
 apt-get install postgresql
 bundle install
