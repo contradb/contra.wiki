@@ -16,3 +16,5 @@ postgres=# \password dm
 Enter new password: balance+swing
 Enter it again: balance+swing
 ```
+Then, for the win, this again:
+`bin/rake db:setup`
