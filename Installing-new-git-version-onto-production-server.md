@@ -21,7 +21,7 @@ __Be careful!__ Substitute the corresponding new fingerprint for the LONG_FINGER
 
 Take a deep breath and migrate the DB
 
-    rake db:migrate
+    bin/rake db:migrate
 
 Finally, smack around the webservers so that they'll load new versions:
 
