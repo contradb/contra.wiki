@@ -1,0 +1,18 @@
+# Ubuntu 14.04 LTS
+```
+apt-get install postgresql
+bundle install
+bin/rake db:setup [fails for lack of priveleges]
+sudo su - postgres -c psql -c 
+```
+
+have a conversation about like this with psql (note that my username is `dm` - you'll want to sub your own username, or even specify something such as contrajane in `config/database.yml`) ...
+```
+postgres=# CREATE USER dm;
+CREATE ROLE
+postgres=# ALTER USER dm superuser;
+ALTER ROLE
+postgres=# \password dm
+Enter new password: balance+swing
+Enter it again: balance+swing
+```
