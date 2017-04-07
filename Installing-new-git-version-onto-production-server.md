@@ -1,5 +1,6 @@
 ssh into contradb.com as the non-root user, and get ready for changes:
 
+    contradb-backup
     cd contra
     sudo service nginx stop
     sudo service unicorn stop
