@@ -8,18 +8,6 @@ ssh into contradb.com as the non-root user, and get ready for changes:
     bundle install --deployment --without development test
     bundle exec rake assets:precompile
 
-Then, if the precompile mentioned creating a new .css file:
-
-    cp public/assets/application-LONG_FINGERPRINT.css public/stylesheets/application.css
-
-And likewise if the precompile created a new .js file:
-
-
-    cp public/assets/application-LONG_FINGERPRINT.js public/javascripts/application.js
-
-
-__Be careful!__ Substitute the corresponding new fingerprint for the LONG_FINGERPRINT bits. 
-
 Take a deep breath and migrate the DB
 
     bin/rake db:migrate
