@@ -20,3 +20,6 @@ Permission granted Friday 12-5-2017, in [RCDCA FB Forum](https://www.facebook.co
 
 # Eric Black
 Permission granted Friday 12-5-2017, in [RCDCA FB Forum](https://www.facebook.com/groups/377161165675/permalink/10155445375140676/?comment_id=10155458614535676&comment_tracking=%7B%22tn%22%3A%22R%22%7D). Here's the [website](http://eric-black.com/Caller/)
+
+# Don Veino (some)
+No response for the general case, but explicit 'yes' for Soft Gummy Tummies, Linda's Gifts, I ♥ Faeries, I ♥ Unicorns and also The Mighty Mommy Mole. Here's the [facebook post](https://www.facebook.com/groups/377161165675/permalink/10155459705985676/?comment_id=10155461006785676&comment_tracking=%7B%22tn%22%3A%22R%22%7D)
