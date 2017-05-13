@@ -1,13 +1,20 @@
-# Everything by Dan Pearl
-Except for [these](http://contradb.com/choreographers/4), obviously. 
+# Dan Pearl
 Authorization given [on Facebook](https://www.facebook.com/groups/377161165675/permalink/10154048823205676/?comment_id=10154049763390676&reply_comment_id=10154052520610676&comment_tracking=%7B%22tn%22%3A%22R2%22%7D).
 
-# Everything by Jim Hemphill
-Enter [these](http://www.childgrove.org/index.php/about-dances/dance-writers/jim-hemphill-dances) 
-except for [these] (http://contradb.com/choreographers/15). 
+# Jim Hemphill
+Permission granted. Check out [these](http://www.childgrove.org/index.php/about-dances/dance-writers/jim-hemphill-dances) 
 Authorization given at Chance Dance, and by [email](https://mail.google.com/mail/u/0/#inbox/15328c9795508e1d) (link is into Dave's inbox)
 
-# Everything by Cary Ravitz
-Enter [these](http://www.dance.ravitz.us/) except for [these] (http://contradb.com/choreographers/2)
+# Cary Ravitz
+Enter [these](http://www.dance.ravitz.us/)
 Blessing via FBMessenger, 3-2-2016. 
 Note: semi-automatic translation of all 140 of these might be possible! If someone decides to go that way, there might be discussion on it [here](https://github.com/dcmorse/contra/issues/106). 
+
+# Yoyo Zhou
+Permission granted Friday 12-5-2017, in FB message to Dave.
+
+# Linda Leslie 
+Permission granted Friday 12-5-2017, in [RCDCA FB Forum](https://www.facebook.com/groups/377161165675/permalink/10155445375140676/?comment_id=10155458614535676&comment_tracking=%7B%22tn%22%3A%22R%22%7D). Here's the [website](http://www.lindalesliecaller.website/)
+
+# Eric Black
+Permission granted Friday 12-5-2017, in [RCDCA FB Forum](https://www.facebook.com/groups/377161165675/permalink/10155445375140676/?comment_id=10155458614535676&comment_tracking=%7B%22tn%22%3A%22R%22%7D). Here's the [website](http://eric-black.com/Caller/)
