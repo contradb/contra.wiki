@@ -1,3 +1,5 @@
+We strive to only publish dances with the permission of the choreographers. Here are notes on some callers who have given explicit permission for ContraDB to publish their work. 
+
 # Dan Pearl
 Authorization given [on Facebook](https://www.facebook.com/groups/377161165675/permalink/10154048823205676/?comment_id=10154049763390676&reply_comment_id=10154052520610676&comment_tracking=%7B%22tn%22%3A%22R2%22%7D).
 
