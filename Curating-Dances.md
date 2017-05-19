@@ -1,4 +1,4 @@
-Entering dances into the DB is a service to the community. In order to ensure that the community gets the greatest benefit from your work, we created these guidelines.
+Entering dances into the DB is a service to the community. Follow these guidelines to ensure that the community gets the greatest benefit from your work.
 
 ## Don't publish broken dances
 
