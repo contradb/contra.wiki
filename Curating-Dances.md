@@ -8,11 +8,11 @@ Instead mark them as 'private'. If you publish broken dances, other users waste 
 
 People out there on the internet are possibly linking to your dance. If you delete/unpublish your dance, then those links will break. 
 
-## Respect Choreographer's desires.
+## Respect choreographer's desires.
 
 It's courteous not to publish a dance unless you have the [consent of the choreographer](http://contradb.com/choreographers).
 
-## Writing Figures
+## Writing figures
 
 * Try to keep each figure's text to one line
 * Breathless phrases are the goal!
