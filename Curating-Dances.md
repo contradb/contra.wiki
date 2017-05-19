@@ -4,7 +4,7 @@ Entering dances into the DB is a service to the community. Follow these guidelin
 
 Instead mark them as 'private'. If you publish broken dances, other users waste time evaluating them for their programs. 
 
-## Once you publish: support your dance!
+## Once you publish: support your dance
 
 People out there on the internet are possibly linking to your dance. If you delete/unpublish your dance, then those links will break. 
 
