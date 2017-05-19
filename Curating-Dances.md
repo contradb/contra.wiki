@@ -26,8 +26,7 @@ It's courteous not to publish a dance unless you have the [consent of the choreo
 * If your figure isn't in the menu - look around for closely related moves (e.g. yearn and slice). If you're still not finding it, use 'custom'. If a figure is reusable enough that there are dances with multiple choreographers using it, it should probably be added to the menus - contact us, or just stuff it in custom - we irregularly audit custom for new move candidates. 
 * Don't write a novel in the per-figure notes. If you need a novel to explain your unconventional move, put an asterisk or something in the per-figure note, and then write your novel in the dance notes. This keeps one figure from distracting from the overall format of the dance. 
 * Use the 'progress' and 'slide' figures to tell ContraDB where the progression is. Your fellow callers will thank you when they can see exactly where it is in a glance. Later, we may add validation, and we'll depend on having it used. 
-* Use '¼' and not '1/4'. We've got Unicode, so use it. 
-
+* Use '¼' and not '1/4', and so on and so forth. 
 
 
  
