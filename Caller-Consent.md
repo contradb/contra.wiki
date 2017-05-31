@@ -12,6 +12,9 @@ Enter [these](http://www.dance.ravitz.us/)
 Blessing via FBMessenger, 3-2-2016. 
 Note: semi-automatic translation of all 140 of these might be possible! If someone decides to go that way, there might be discussion on it [here](https://github.com/dcmorse/contra/issues/106). 
 
+# Bob Green
+Permission granted via text to Allison 05-16-2017
+
 # Yoyo Zhou
 Permission granted Friday 12-5-2017, in FB message to Dave.
 
