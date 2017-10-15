@@ -1,4 +1,4 @@
-## Filter basics
+## Filter Basics
 You can search dances for patterns of figures. You build up
 queries using select boxes. The terms in the select boxes are detailed
 here. 
@@ -22,7 +22,7 @@ are allemandes.
 'Then' gets more interesting when it's subexpressions are more than
 simple figures - e.g. 'anything but' and 'only', but for that we need
 a more complicated understanding of queries.
-## DONE Queries get more complicated
+## Queries Actually Match Specific Figures
 Up until now, it's been possible to think of each query matching or
 not matching on a dance as a whole. But in order to do more complicated
 queries, we'll need to think of a query matching or not matching on each
