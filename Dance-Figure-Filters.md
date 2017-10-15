@@ -43,7 +43,7 @@ figures will ever match.
 ### no
 The dance and all figures match iff the subexpression doesn't match. 
 This is important if you're using 'then': 'swing then no hey'
-is a more confusing way to say 'swing and no hey'.
+will match the same dances as 'swing and no hey'.
 ### anything but
 What we were maybe trying to get in the previous example was a search
 for dances that had a swing followed by any move besides a hey. Enter
