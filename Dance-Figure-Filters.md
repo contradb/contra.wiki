@@ -14,8 +14,8 @@ Matches iff the subexpression does not match.
 ### then
 Like `and`, but the subexpressions have to match in the order they
 appear in the dance. For example, You can use this to check for dances
-with `roll away` immediately followed by `swing`, whereas with `and`
-you could only check to see if the dance had both a `roll away` and a
+with a roll away immediately followed by a swing, whereas with `and`
+you could only check to see if the dance had both a roll away and a
 swing.
 Note: this search wraps around the end of the dance, so `allemande
 then allemande` will match a dance where the first and last figures
@@ -58,4 +58,5 @@ practical, and anyway `all x` is equivalent to `anything but no x`,
 but it seems somehow to complete the set. Here's one possible
 application: imagine teaching contra to a preschool, and you want to
 find only dances with certain figures. You could use: `all swing or
-allemande or circle or do si do or progress`.
+allemande or circle or do si do or progress` to search for dances 
+that use only simple moves.
