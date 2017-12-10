@@ -22,11 +22,12 @@ It's courteous not to publish a dance unless you have the [consent of the choreo
 * If a dash isn't working, commas and '&'s also are used. 
 * Avoid semicolons, periods, capitalization, or multiple sentences in your figures.
 * Try to avoid move type 'custom', because [figure analysis](http://contradb.com/figures) doesn't work as well on dances with 'custom'. 
-* Never, ever use 'custom yucky'
 * If your figure isn't in the menu - look around for closely related moves (e.g. yearn and slice). If you're still not finding it, use 'custom'. If a figure is reusable enough that there are dances with multiple choreographers using it, it should probably be added to the menus - contact us, or just stuff it in custom - we irregularly audit custom for new move candidates. 
 * Don't write a novel in the per-figure notes. If you need a novel to explain your unconventional move, put an asterisk or something in the per-figure note, and then write your novel in the dance notes. This keeps one figure from distracting from the overall format of the dance. 
 * Use the 'progress' and 'slide' figures to tell ContraDB where the progression is. Your fellow callers will thank you when they can see exactly where it is in a glance. Later, we may add validation, and we'll depend on having it used. 
 * Use '¼' and not '1/4', and so on and so forth. 
+* You are encoursaged use `ladles` and `gentlespoons` in notes. This may aid a future automated translation to your terms of choice. 
+* Ditto for `gyre`. 
 
 
  
