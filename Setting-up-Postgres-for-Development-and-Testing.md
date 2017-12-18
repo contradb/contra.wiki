@@ -3,8 +3,11 @@
 ```
 sudo apt-get install postgresql
 bundle install
-bin/rake db:setup [fails for lack of priveleges]
-sudo su - postgres -c psql -c 
+bin/rake db:setup
+```
+That last command fails - don't panic - it's time to talk directly to postgres and setup a user!
+```
+sudo su - postgres -c psql
 ```
 
 have a conversation about like this with psql (note that my username is `dm` - you'll want to sub your own username, or even specify something such as contrajane in `config/database.yml`) ...
