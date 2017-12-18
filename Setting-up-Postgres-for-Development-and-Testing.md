@@ -1,7 +1,7 @@
 # Ubuntu 14.04 LTS
 ## Ubuntu 15.10 was similar
 ```
-apt-get install postgresql
+sudo apt-get install postgresql
 bundle install
 bin/rake db:setup [fails for lack of priveleges]
 sudo su - postgres -c psql -c 
