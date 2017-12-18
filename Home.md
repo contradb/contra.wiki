@@ -4,9 +4,5 @@ Welcome to the ContraDB wiki, the site for helping contributors to ContraDB. If 
 
 ## What can I do to help?
 * Enter [dances](https://github.com/dcmorse/contra/wiki/Caller-Consent) into the DB 
-* help with any of the [myriad programming tasks](https://github.com/dcmorse/contra/issues), especially with those tagged with ["Help Wanted"](https://github.com/dcmorse/contra/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) or just ask what 'sup.
+* If you've got programming or sysadmin skills, lend a hand.
 
-## What's next?
-ContraDB is fairly feature-complete, at least in sketch form. The current tasks are to 
-- Add more and better figures
-- Get more dances in the DB
