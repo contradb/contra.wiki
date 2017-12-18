@@ -20,6 +20,8 @@ postgres=# \password dm
 Enter new password: balance+swing
 Enter it again: balance+swing
 ```
+**Control-d** out of psql to drop back to the shell. 
+
 Then, for the win, this again:
 
 ```
