@@ -1,4 +1,9 @@
-# Ubuntu 14.04-16.04
+# Installing a new database image onto a working postgres development setup
+```
+bundle exec rake db:drop db:create && psql contradev < ~/contradb-2017-03-30.sql
+```
+
+# Configuring Ubuntu 14.04-16.04 for the first time
 
 ```
 sudo apt-get install postgresql
