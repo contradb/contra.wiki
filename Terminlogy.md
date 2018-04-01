@@ -10,15 +10,18 @@ A move is encoded as a string. It can contain at a minimum letters, spaces, sing
 
 ## Alias
 
-An alias is a type of move, that prints with a different move string and is a popular shorthand for a move meeting certain conditions. 
-* `'see saw'` is an alias for the move `'do si do'` with the parameter set to left shoulder. 
-* `'swat the flea'` is an alias for the move `'box the gnat'` with the parameter set to the left hand.
-* `'meltdown swing'` will soon (4-2018) be an alias for `'swing'`, with the prefix parameter set to something like `'meltdown'`.
+Consider dancing a see saw. Many people teach it as 'left shoulder do si do', but many people expect to find 'see saw' in the menus. Internally, ContraDB wants to encode it as a do si do with a shoulder parameter set to the left shoulder. If someone clicks the radio button to make it a right shoulder thing, we don't want to call that thing a 'right shoulder see saw', whe just wanna call it a 'do si do'. 
+
+Aliases are introduced to manage this complexity. Aliases are strings of the same format as moves. 
+
+* `'see saw'` is an alias for the move `'do si do'` - some do si dos are see saws, not all see saws are do si dos
+* `'swat the flea'` is an alias for the move `'box the gnat'` - all swat the fleas are box the gnats, not all box the gnats are swat the fleas
+* `'meltdown swing'` will soon (4-2018) be an alias for `'swing'` - all meltdown swings are swings, not all swings are meltdown swings.
 * Most moves are aliased to themselves, for example `alias('allemande')` → `'allemande'`
 
 You can see a list of all the aliases by visiting http://contradb.com/figures. 
 
-Because aliases are kind of a late feature addition, and because aliases are technically moves, many functions that claim to operate on moves may actually operate on aliases just fine. The terminology distinction is mainly significant in code that cares (e.g. search and figure editor). 
+You can get the most specific alias for a figure by calling `alias(figure)`. You can get the move by calling `move(figure)`. 
 
 ## Figure Definition
 
