@@ -10,7 +10,7 @@ A move is encoded as a string. It can contain at a minimum letters, spaces, sing
 
 ## Alias
 
-An alias is popular shorthand for a move meeting certain conditions. 
+An alias is a type of move, that prints with a different move string and is a popular shorthand for a move meeting certain conditions. 
 * `'see saw'` is an alias for the move `'do si do'` with the parameter set to left shoulder. 
 * `'swat the flea'` is an alias for the move `'box the gnat'` with the parameter set to the left hand.
 * `'meltdown swing'` will soon (4-2018) be an alias for `'swing'`, with the prefix parameter set to something like `'meltdown'`.
@@ -18,7 +18,7 @@ An alias is popular shorthand for a move meeting certain conditions.
 
 You can see a list of all the aliases by visiting http://contradb.com/figures. 
 
-Because aliases are kind of a late feature addition, many functions that claim to operate on moves may actually operate on aliases just fine. The distinction is mainly in code that cares (e.g. search and figure editor). 
+Because aliases are kind of a late feature addition, and because aliases are technically moves, many functions that claim to operate on moves may actually operate on aliases just fine. The terminology distinction is mainly significant in code that cares (e.g. search and figure editor). 
 
 ## Figure Definition
 
