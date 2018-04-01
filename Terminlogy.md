@@ -36,6 +36,12 @@ defineFigure("do si do",
 
 ### Formal Parameters
 
+Notice the second argument to defineFigure above:
+```
+[param_subject_pairz, param_right_shoulder_spin, param_once_around, param_beats_8]
+```
+This is the formal parameter list for the figure. 
+
 Each figure takes zero or more _params_, of various types. Each type is presented to the user by a specialized UI element called a _chooser_. For example, one chooser type is `chooser_revolutions`, used in circle and allemande.
 
 #### params 
