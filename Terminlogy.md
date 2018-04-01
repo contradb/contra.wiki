@@ -72,16 +72,29 @@ We use a lot of select boxes for choosing sets of dancers, so there is a large t
 
 # Dialects
 
+Contra dancers want to be able to rename 'gentlespoons' to 'larks'. They want to be able to rename 'gyre' to 'darcy'. A dialect is a parameter to every function that can ever print a figure or move, and it contains information for doing that. 
+
+A dialect is a set of idioms, represented as a hash for ease of transmission via JSON. It's not directly represented in the database. 
+
 ## Idiom
 
-### Term
-
-### Substitution
-
+An idiom maps a term to a substitution and is saved in the database. 
 
 # Dance
 
+'nuff said!
+
 # Choreographer
 
+People who write dances!
+
 # Program
+
+An ordered list of activities
+
 ## Activity
+
+An activity has an optional dance and an optional note. The dance can be nil because it's a dance outside the scope of contradb - e.g. break, waltz, a squaredance, or a hyperlink to another dance off site.
+
+# User
+What you'd expect. An Admin is a user with the "admin" boolean set to true. They have broader powers to view/edit dances and choreographers. 
