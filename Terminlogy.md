@@ -34,7 +34,7 @@ defineFigure("do si do",
 
 ```
 
-### Formal Parameters aka Parameter Values
+### Formal Parameters
 
 Notice the second argument to defineFigure above:
 ```
@@ -68,7 +68,7 @@ Figures in dances pair a move with some actual parameters. If you look at the js
 ```
 [Editors note: at time of writing, the data format is changing a bit. In older versions of contradb this move would actually be "see saw". Assuming things merge, this doc will be correct by the time you read this 3-31-2018]
 
-### Actual Parameters
+### Actual Parameters aka Parameter Values
 
 These have types defined above in the figure definition. Also, generically, all actual parameters can accept `nil`. In they can also accept the string `'*'` in searches, which has the intuitive wildcard meaning. 
 
