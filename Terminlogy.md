@@ -82,7 +82,7 @@ An idiom maps a term to a substitution and is saved in the database.
 
 # Dance
 
-'nuff said!
+I'm pretty sure you know what a dance is. 
 
 # Choreographer
 
