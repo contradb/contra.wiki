@@ -46,9 +46,12 @@ Each figure takes zero or more _params_, of various types. Each type is presente
 
 #### params 
 
-Params set defaults. Examples:
+The main job of params is to specify a type of the parameter.
 
-* the default subject of the move swing is `'partners'`.
+They also have an important secondary purpose. Params usually specify defaults. Examples:
+
+* the default subject of the move swing is `'partners'`. It's good to take a guess, because half the time we're right and save the user 2 valuable mouse clicks!
+* By contradb convention, the default number of revolutions is one. Even though circle three-quarters is more common than circle once. Even though allemande once and a half is more common than allemande once. 
 * the default shoulder of the move do si do is `true` (meaning right shoulder).
 * the default shoulder of the alias see saw is `false` (meaning left shoulder), overriding do si do's weaker default. 
 
