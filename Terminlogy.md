@@ -59,8 +59,6 @@ They also have an important secondary purpose. Params usually specify defaults. 
 
 choosers are tied to specific UI widgets for presentation. The boolean chooser is a check box, the revolutions chooser is a select box for an angle. 
 
-If you're wondering why we need both choosers and booleans, consider the case of the allemande orbit figure, which typically has the center couple rotate once and a half, and the outer couple rotate a half. The figure for allemande orbit has two params for revolutions, and each uses the same chooser_revolutions. 
-
 ## Figure
 
 Figures in dances pair a move with some actual parameters. If you look at the json, it is literally 
