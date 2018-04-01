@@ -34,7 +34,7 @@ defineFigure("do si do",
 
 ```
 
-### Formal Parameters
+### Formal Parameters aka Parameter Values
 
 Notice the second argument to defineFigure above:
 ```
