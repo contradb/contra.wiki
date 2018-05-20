@@ -8,15 +8,15 @@ At the bottom of the dance editor, you can select 'published' or 'private' befor
 People out there on the internet are possibly linking to your dance. If you delete/unpublish your dance, then those links will break. 
 
 ### Respect choreographer's desires.
-Per our in-process [contradb ethics](https://github.com/contradb/contra/issues/297), check the [choreographers catalog](http://contradb.com/choreographers) to see whether they've given unlimited publishing consent. If nothing is marked, and if you're able, reach out to ask permission. (If you receive unlimited consent, let adminisaur(adminisaur@contradb.com) know so the catalog can be updated.)
+Per our in-process [contradb ethics](https://github.com/contradb/contra/issues/297), check the [choreographers catalog](http://contradb.com/choreographers) to see whether they've given unlimited publishing consent. If nothing is marked, and if you're able, reach out to ask permission. (If you receive unlimited consent, let [adminisaur](adminisaur@contradb.com) know so the catalog can be updated.)
 
 ## Writing figures
 ### figure selection
 * Our aim is to have all contra figures, and all their parameters, in our dropdown library. If something isn't simple to input, please [email us](adminisaur@contradb.com) and let us fix it. We can't solve a problem we don't know about, and if you fight the library to enter your dance, it might not show up correctly in the search results. 
 * Try to avoid move type 'custom', because [figure analysis](http://contradb.com/figures) doesn't work as well on dances with 'custom'. 
-* If your figure isn't in the menu - look for related moves (e.g. yearn and slice). If you're still not finding it, use 'custom'. We irregularly audit 'custom' moves, and if a figure 
+* If your figure isn't in the menu - look for related moves (e.g. yearn and slice). If you're still not finding it, use 'custom'. We irregularly audit 'custom' moves, and if a figure is used in dances from more than one choreographer, we will support it.
 * a custom move set to 0 beats is the currently accepted way to encode a MEANWHILE move. This won't remain the case forever. 
-* Use the 'progress' and 'slide' figures to tell ContraDB where the progression is. Later, we may add validation, and we'll depend on having it used.
+* Use the 'progress' and 'slide' "figures" to tell ContraDB where the progression is. Later, we may add validation, and we'll depend on having it used.
 
 ### typography
 * Try to keep each figure's text to one line. Avoid semicolons, periods, or multiple sentences in your figures.
