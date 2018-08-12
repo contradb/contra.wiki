@@ -16,7 +16,7 @@ Per our in-process [contradb ethics](https://github.com/contradb/contra/issues/2
 * Try to avoid move type 'custom', because [figure analysis](http://contradb.com/figures) doesn't work as well on dances with 'custom'. 
 * If your figure isn't in the menu - look for related moves (e.g. yearn and slice). If you're still not finding it, use 'custom'. We irregularly audit 'custom' moves, and if a figure is used in dances from more than one choreographer, we will support it.
 * a custom move set to 0 beats is the currently accepted way to encode a MEANWHILE move. This won't remain the case forever. 
-* Use the 'progress' and 'slide' "figures" to tell ContraDB where the progression is. Later, we may add validation, and we'll depend on having it used.
+* Use the '⁋rogress' menu option at least once per dance. It's understood to mean the progression happens after the figure. 
 
 ### typography
 * Try to keep each figure's text to one line. Avoid semicolons, periods, or multiple sentences in your figures.
