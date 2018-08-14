@@ -49,7 +49,8 @@ This is important if you're using `then`: `swing then no hey`
 will match the same dances as `swing and no hey`.
 ### anything but
 What we were maybe trying to get in the previous example was a search
-for dances that had a swing followed by any move besides a hey. Enter
+for dances that had a swing followed by any move besides a hey, but that
+were still allowed to have heys elsewhere in the dance. Enter
 `anything but`. `anything but` matches only figures that are not
 matched by their subexpression.  
 `swing then anything but hey` - will match dances with a swing
