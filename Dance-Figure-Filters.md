@@ -59,6 +59,6 @@ The dance matches only if every figure matches - this isn't too
 practical, and anyway `all x` is equivalent to `anything but no x`,
 but it seems somehow to complete the set. Here's one possible
 application: imagine teaching contra to a preschool, and you want to
-find only dances with certain figures. You could use: `all swing or
-allemande or circle or do si do or progress` to search for dances 
+find only dances with certain figures. You could use: `all (swing or
+allemande or circle or do si do or progress or ...)` to search for dances 
 that use only simple moves.
