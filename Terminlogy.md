@@ -16,7 +16,7 @@ Aliases are introduced to manage this complexity. Aliases are strings of the sam
 
 * `'see saw'` is an alias for the move `'do si do'` - some do si dos are see saws, not all see saws are do si dos
 * `'swat the flea'` is an alias for the move `'box the gnat'` - all swat the fleas are box the gnats, not all box the gnats are swat the fleas
-* `'meltdown swing'` will soon (4-2018) be an alias for `'swing'` - all meltdown swings are swings, not all swings are meltdown swings.
+* `'meltdown swing'` is an alias for `'swing'` - all meltdown swings are swings, not all swings are meltdown swings.
 * Most moves are aliased to themselves, for example `alias('allemande')` → `'allemande'`
 
 You can see a list of all the aliases by visiting http://contradb.com/figures. 
@@ -66,11 +66,10 @@ Figures in dances pair a move with some actual parameters. If you look at the js
 ```
 {move:"do si do", parameter_values:["ladles",false,360,8]}
 ```
-[Editors note: at time of writing, the data format is changing a bit. In older versions of contradb this move would actually be "see saw". Assuming things merge, this doc will be correct by the time you read this 3-31-2018]
 
 ### Actual Parameters aka Parameter Values
 
-These have types defined above in the figure definition. Also, generically, all actual parameters can accept `nil`. In they can also accept the string `'*'` in searches, which has the intuitive wildcard meaning. 
+These have types defined above in the figure definition. Also, generically, all actual parameters except beats can accept `nil`. In they can also accept the string `'*'` in searches, which has the intuitive wildcard meaning. 
 
 ## Dancers
 
