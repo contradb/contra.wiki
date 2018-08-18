@@ -69,7 +69,7 @@ Figures in dances pair a move with some actual parameters. If you look at the js
 
 ### Actual Parameters aka Parameter Values
 
-These have types defined above in the figure definition. Also, generically, all actual parameters except beats can accept `nil`. In they can also accept the string `'*'` in searches, which has the intuitive wildcard meaning. 
+These have types defined above in the figure definition. Also, generically, all actual parameters except beats can accept `nil`. Actual parameters can also accept the string `'*'` in searches, which has the intuitive wildcard meaning. 
 
 ## Dancers
 
