@@ -1,16 +1,19 @@
+# How to Search
 ## Introduction
 You can search dances for patterns of figures. [This video](https://www.youtube.com/watch?v=pAEUoKCn63o) walks you through it. 
 
 ## Filter Operator Reference
 
 ### figure
-Matches if and only if (iff) there is a figure somewhere in the dance.
+The dance matches if and only if (iff) there is a figure somewhere in the dance.
+### formation
+The dance matches iff it's formation matches.
 ### and
-Matches iff all the subexpressions match.
+Matches iff all the subexpressions match the dance.
 ### or
-Matches iff any of the subexpressions match.
+Matches iff any of the subexpressions match the dance.
 ### no
-Matches iff the subexpression does not match. 
+Matches iff the subexpression does not match the dance. 
 ### then
 Like `and`, but the subexpressions have to match in the order they
 appear in the dance. For example, You can use this to check for dances
@@ -35,7 +38,7 @@ query can match a dance, and match zero or more figures - we'll see an
 example of a dance matching with zero figures with `and`, below.
 ### or
 Figures match if any subexpression matches that figure. The dance
-matches if any figure matches. 
+matches if any subexpression matches.
 ### and
 The dance matches if all the subexpressions match the
 dance. Individual figures match if they match in all
@@ -43,8 +46,12 @@ subexpressions. So it's common to have a matching dance that has zero
 matching subexpressions. E.g. `chain and hey` will match lots of
 dances, but since no single figure is both a chain and a hey, no
 figures will ever match.
+### and-figurewise
+[proposed 8-2018]
+The dance matches if all the subexpressions overlap at least one figure. If the subexpressions match, but can't find a common figure, then and-figurewise will not match the dance. Otherwise, the common figures are the result of the match.
 ### no
-The dance and all figures match iff the subexpression doesn't match. 
+The dance matches iff the subexpression doesn't match. 
+If the dance matches, then all figures match.
 This is important if you're using `then`: `swing then no hey`
 will match the same dances as `swing and no hey`.
 ### anything but
@@ -54,6 +61,7 @@ were still allowed to have heys elsewhere in the dance. Enter
 `anything but`. `anything but` matches only figures that are not
 matched by their subexpression. `swing then anything but hey` - 
 will match dances with a swing followed by any figure not a hey.
+[8-2018 propose to rename `anything-but` to `not-figurewise` in the spirit of `and-figurewise`]
 ### all
 The dance matches only if every figure matches - this isn't too
 practical, and anyway `all x` is equivalent to `anything but no x`,
