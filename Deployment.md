@@ -1,14 +1,8 @@
-ssh into contradb.com as the non-root user, and get ready for changes:
+ssh into contradb.com as the non-root user, and run the shell command:
+```
+deploy
+```
+Then check that https://contradb.com comes up. 
 
-    contradb-backup
-    cd contra
-    sudo service nginx stop
-    sudo service unicorn_contra stop
-    git pull
-    bundle install --deployment --without development test
-    bundle exec rake assets:precompile
-    bin/rake db:migrate
-    sudo service nginx start
-    sudo service unicorn_contra start
+About 50% of the time this fails to restart unicorn. If you look through the command history, or look at the deploy command, you'll see how to start it. 
 
-That's it! You've installed the latest version off of github.
